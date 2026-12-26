@@ -201,7 +201,7 @@ const ServicesSection = () => {
                 </div>
                 <div className="mt-8">
                   <Link
-                    href={`/services/${service.title.toLowerCase().replace(/ /g, '-')}`}
+                    href={`/explore/${service.title.toLowerCase().replace(/ /g, '-')}`}
                     className="inline-block bg-gradient-to-r from-blue-500 to-purple-600 text-white px-8 py-4 rounded-full hover:from-blue-600 hover:to-purple-700 transition-all duration-300 font-semibold shadow-lg hover:shadow-xl transform hover:scale-110"
                   >
                     Explore with AI
