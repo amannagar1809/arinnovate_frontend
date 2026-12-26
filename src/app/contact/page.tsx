@@ -83,7 +83,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="text-lg font-semibold">Address</p>
-                      <p className="text-gray-300">Innovation Drive<br />Indore, India</p>
+                      <p className="text-gray-300">Unit No. 227a, 2nd Floor, Ascent Arcade,<br />Shahpur Bamheta, Ghaziabad, UP 201002</p>
                     </div>
                   </div>
                 </div>

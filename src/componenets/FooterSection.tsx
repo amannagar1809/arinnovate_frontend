@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { Linkedin, Twitter, Facebook, Mail, Phone, MapPin } from 'lucide-react';
+import NewsletterForm from './NewsletterForm';
 
 const FooterSection = () => {
   return (
@@ -9,11 +10,11 @@ const FooterSection = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
           {/* Company Info */}
           <div className="space-y-4">
-            <h3 className="text-lg sm:text-xl lg:text-2xl font-bold text-white mb-4">Arinnovate Technologies LLP</h3>
+            <h3 className="text-lg sm:text-xl lg:text-2xl font-bold text-white mb-4">Arinnovate Technologies</h3>
             <p className="text-xs sm:text-sm leading-relaxed">
               Driving innovation through cutting-edge technology solutions. Empowering businesses to thrive in the digital age.
             </p>
-            <p className="text-xs">© {new Date().getFullYear()} Arinnovate Technologies LLP. All rights reserved.</p>
+            <p className="text-xs">© {new Date().getFullYear()} Arinnovate Technologies. All rights reserved.</p>
           </div>
 
           {/* Quick Links */}
@@ -62,7 +63,7 @@ const FooterSection = () => {
               </div>
               <div className="flex items-start space-x-3">
                 <MapPin className="h-4 w-4 text-yellow-400 mt-0.5" />
-                <span className="text-xs sm:text-sm">Innovation Drive, Vijay Nagar,AB Road Indore, India</span>
+                <span className="text-xs sm:text-sm">Unit No. 227a, 2nd Floor, Ascent Arcade, Shahpur Bamheta, Ghaziabad, UP 201002</span>
               </div>
             </div>
           </div>
@@ -73,16 +74,10 @@ const FooterSection = () => {
             <div className="space-y-4">
               <div>
                 <p className="text-xs sm:text-sm mb-2">Subscribe to our newsletter for the latest updates.</p>
-                <div className="flex">
-                  <input
-                    type="email"
-                    placeholder="Enter your email"
-                    className="flex-1 px-3 py-2 bg-gray-800 border border-gray-600 rounded-l-md text-white placeholder-gray-400 focus:outline-none focus:border-yellow-400 text-xs sm:text-sm"
-                  />
-                  <button className="px-4 py-2 bg-yellow-500 text-black font-semibold rounded-r-md hover:bg-yellow-400 transition duration-300 text-xs sm:text-sm">
-                    Subscribe
-                  </button>
-                </div>
+                <NewsletterForm
+                  inputClassName="flex-1 min-w-0 px-3 py-2 bg-gray-800 border border-gray-600 rounded-l-md text-white placeholder-gray-400 focus:outline-none focus:border-yellow-400 text-xs sm:text-sm"
+                  buttonClassName="px-4 py-2 bg-yellow-500 text-black font-semibold rounded-r-md hover:bg-yellow-400 transition duration-300 text-xs sm:text-sm disabled:opacity-60"
+                />
               </div>
               <div>
                 <p className="text-xs sm:text-sm mb-2">Follow us on social media</p>

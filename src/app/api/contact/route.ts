@@ -43,12 +43,13 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ error: 'Invalid email address.' }, { status: 400 });
     }
 
-    const host = process.env.SMTP_HOST;
+    const host = process.env.SMTP_HOST || 'smtp.gmail.com';
     const port = Number(process.env.SMTP_PORT || 587);
-    const user = process.env.SMTP_USER;
-    const pass = process.env.SMTP_PASS;
-    const from = process.env.SMTP_FROM;
-    const to = process.env.SMTP_TO;
+    const user = process.env.SMTP_USER || process.env.APP_USERNAME;
+    const pass = process.env.SMTP_PASS || process.env.APP_PASSWORD;
+    const from = process.env.SMTP_FROM || process.env.APP_USERNAME;
+    const to = process.env.SMTP_TO || process.env.APP_TO || user;
+    const appName = process.env.APP_NAME || 'Arinnovate Technologies';
 
     if (!host || !user || !pass || !from || !to) {
       console.error('SMTP configuration is incomplete');
@@ -94,7 +95,7 @@ export async function POST(request: NextRequest) {
 
     const fromAddress = from.includes('<')
       ? from
-      : `"Arinnovate Contact Form" <${from}>`;
+      : `"${appName} Contact Form" <${from}>`;
 
     const info = await transporter.sendMail({
       from: fromAddress,

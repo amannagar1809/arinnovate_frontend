@@ -4,6 +4,7 @@ import FooterSection from '../../componenets/FooterSection';
 import Link from 'next/link';
 import { Calendar, User, ArrowRight } from 'lucide-react';
 import Image from 'next/image';
+import NewsletterForm from '../../componenets/NewsletterForm';
 const insights = [
   {
     id: 1,
@@ -139,16 +140,11 @@ export default function InsightsPage() {
             <p className="text-base sm:text-lg text-gray-300 mb-6 sm:mb-8 max-w-2xl mx-auto">
               Subscribe to our newsletter for the latest insights and industry updates delivered to your inbox.
             </p>
-            <div className="max-w-md mx-auto flex">
-              <input
-                type="email"
-                placeholder="Enter your email"
-                className="flex-1 px-4 py-3 bg-gray-800 border border-gray-600 rounded-l-lg text-white placeholder-gray-400 focus:outline-none focus:border-yellow-400 text-sm sm:text-base"
-              />
-              <button className="px-4 sm:px-6 py-3 bg-yellow-500 text-black font-semibold rounded-r-lg hover:bg-yellow-400 transition text-sm sm:text-base">
-                Subscribe
-              </button>
-            </div>
+            <NewsletterForm
+              className="max-w-md mx-auto"
+              inputClassName="flex-1 min-w-0 px-4 py-3 bg-gray-800 border border-gray-600 rounded-l-lg text-white placeholder-gray-400 focus:outline-none focus:border-yellow-400 text-sm sm:text-base"
+              buttonClassName="px-4 sm:px-6 py-3 bg-yellow-500 text-black font-semibold rounded-r-lg hover:bg-yellow-400 transition text-sm sm:text-base disabled:opacity-60"
+            />
           </div>
         </section>
       </main>
