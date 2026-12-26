@@ -31,12 +31,12 @@ export default function Header() {
         <div className="flex items-center space-x-2">
           <Image
             src="/logo.png"
-            alt="Arinnovate Solutions Logo"
+            alt="Arinnovate Technologies LLP Logo"
             width={32}
             height={32}
             className="h-6 sm:h-8 w-auto"
           />
-          <span className="font-bold text-lg sm:text-xl bg-gradient-to-r from-yellow-400 to-orange-500 bg-clip-text text-transparent">Arinnovate Solutions</span>
+          <span className="font-bold text-lg sm:text-xl bg-gradient-to-r from-yellow-400 to-orange-500 bg-clip-text text-transparent">Arinnovate Technologies LLP</span>
         </div>
 
         {/* Desktop Navigation */}

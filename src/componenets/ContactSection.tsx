@@ -47,7 +47,7 @@ const ContactSection = () => {
       return;
     }
 
-    alert('Thank you for contacting Arinnovate Solutions. We will get back to you soon!');
+    alert('Thank you for contacting Arinnovate Technologies LLP. We will get back to you soon!');
     setFormData({ name: '', email: '', phone: '', company: '', subject: '', message: '' });
     setErrors({});
   };

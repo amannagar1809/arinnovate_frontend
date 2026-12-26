@@ -60,7 +60,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="text-lg font-semibold">Email</p>
-                      <p className="text-gray-300">info@arinnovatesolutions.in</p>
+                      <p className="text-gray-300">info@arinnovate.tech</p>
                     </div>
                   </div>
                   <div className="flex items-center space-x-4">

@@ -15,7 +15,7 @@ export default function AboutPage() {
           {/* Hero Section */}
           <div className="text-center mb-20">
             <h1 className="text-6xl font-extrabold mb-8 text-white animate-float">
-              About Arinnovate Solutions
+              About Arinnovate Technologies LLP
             </h1>
             <p className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
               We are a leading technology consulting firm dedicated to transforming businesses through innovative AI-powered solutions. Our mission is to empower organizations to thrive in the digital age.
@@ -27,7 +27,7 @@ export default function AboutPage() {
             <div>
               <h2 className="text-4xl font-bold mb-8 text-white">Our Story</h2>
               <p className="text-lg text-gray-300 leading-relaxed mb-6">
-                Founded in 2024, Arinnovate Solutions emerged from a vision to bridge the gap between cutting-edge technology and business needs. Our founders, a team of seasoned technology experts and business strategists, recognized the transformative potential of AI and digital technologies.
+                Founded in 2024, Arinnovate Technologies LLP emerged from a vision to bridge the gap between cutting-edge technology and business needs. Our founders, a team of seasoned technology experts and business strategists, recognized the transformative potential of AI and digital technologies.
               </p>
               <p className="text-lg text-gray-300 leading-relaxed mb-6">
                 What started as a small consultancy has grown into a comprehensive technology partner, serving clients across various industries. We&apos;ve helped hundreds of businesses navigate digital transformation, implement AI solutions, and achieve sustainable growth.
@@ -39,7 +39,7 @@ export default function AboutPage() {
             <div className="flex items-center justify-center">
               <Image
                 src="/logo.png"
-                alt="Arinnovate Solutions Logo"
+                alt="Arinnovate Technologies LLP Logo"
                 width={300}
                 height={300}
                 className="rounded-2xl shadow-2xl"

@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Arinnovate solutions",
-  description: "Arinnovate Solutions LLP",
+  title: "Arinnovate Technologies LLP",
+  description: "Arinnovate Technologies LLP",
 };
 
 export default function RootLayout({

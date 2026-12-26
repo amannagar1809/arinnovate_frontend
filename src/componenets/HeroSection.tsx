@@ -25,7 +25,7 @@ export default function HeroSection() {
           Building a better working world
         </h1>
         <p className="text-white text-base sm:text-lg md:text-xl lg:text-2xl max-w-3xl mb-6 sm:mb-8 drop-shadow-md">
-          At Arinnovate Solutions, we help businesses transform and grow with innovative technology solutions.
+          At Arinnovate Technologies LLP, we help businesses transform and grow with innovative technology solutions.
         </p>
         <a
           href="#contact"

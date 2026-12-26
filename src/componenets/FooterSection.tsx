@@ -9,11 +9,11 @@ const FooterSection = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
           {/* Company Info */}
           <div className="space-y-4">
-            <h3 className="text-lg sm:text-xl lg:text-2xl font-bold text-white mb-4">Arinnovate Solutions</h3>
+            <h3 className="text-lg sm:text-xl lg:text-2xl font-bold text-white mb-4">Arinnovate Technologies LLP</h3>
             <p className="text-xs sm:text-sm leading-relaxed">
               Driving innovation through cutting-edge technology solutions. Empowering businesses to thrive in the digital age.
             </p>
-            <p className="text-xs">© {new Date().getFullYear()} Arinnovate Solutions. All rights reserved.</p>
+            <p className="text-xs">© {new Date().getFullYear()} Arinnovate Technologies LLP. All rights reserved.</p>
           </div>
 
           {/* Quick Links */}
@@ -54,7 +54,7 @@ const FooterSection = () => {
             <div className="space-y-3">
               <div className="flex items-center space-x-3">
                 <Mail className="h-4 w-4 text-yellow-400" />
-                <span className="text-xs sm:text-sm">info@arinnovatesolutions.in</span>
+                <span className="text-xs sm:text-sm">info@arinnovate.tech</span>
               </div>
               <div className="flex items-center space-x-3">
                 <Phone className="h-4 w-4 text-yellow-400" />
@@ -88,7 +88,7 @@ const FooterSection = () => {
                 <p className="text-xs sm:text-sm mb-2">Follow us on social media</p>
                 <div className="flex space-x-4">
                   <a
-                    href="https://www.linkedin.com/company/arinnovate-solutions/"
+                    href="https://www.linkedin.com/company/arinnovate-technologies/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-gray-400 hover:text-yellow-400 transition duration-300"
