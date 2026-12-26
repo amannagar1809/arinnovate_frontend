@@ -71,7 +71,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="text-lg font-semibold">Phone</p>
-                      <p className="text-gray-300">+91 89894 75790</p>
+                      <p className="text-gray-300">+91 6269034011</p>
                     </div>
                   </div>
                   <div className="flex items-start space-x-4">
