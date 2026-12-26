@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Arinnovate Technologies LLP",
+  title: "Arinnovate Technologies",
   description: "Arinnovate Technologies LLP",
 };
 
